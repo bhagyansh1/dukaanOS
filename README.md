@@ -41,3 +41,16 @@ The poster and city tiles use CSS gradients rather than remote image dependencie
 ## Photo assets update
 This version includes five original generated retail photos in `assets/images/`.
 The landing-page feature posters, 14 module tiles, and Why Dukaan cards now use these local image files. Because the images are stored in the repository, they do not depend on an external image host.
+
+
+## Cities section
+The city directory is intentionally text-only. City names are displayed in a clean responsive grid with subtle dividers; no city photos, gradients, or image placeholders are used.
+
+
+## Consolidated visual update
+- Each of the 14 module cards now has its own distinct image file under `assets/images/module-*.jpg`.
+- The five hero posters use separate local retail photographs.
+- The three Why Dukaan cards use separate supporting images.
+- The Cities section is text-only: no photos, gradients, or placeholder image blocks.
+- All images are stored locally in this repository; no remote image host is required for these visuals.
+- Existing landing page, dashboard prototype, navigation, and local demo-form behavior are preserved.
