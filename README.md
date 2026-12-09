@@ -36,3 +36,8 @@ Open `index.html` in a browser, or use VS Code Live Server.
 
 ## Images
 The poster and city tiles use CSS gradients rather than remote image dependencies, so the page still renders if external image services are unavailable. Replace these gradients with properly licensed shop photography if desired.
+
+
+## Photo assets update
+This version includes five original generated retail photos in `assets/images/`.
+The landing-page feature posters, 14 module tiles, and Why Dukaan cards now use these local image files. Because the images are stored in the repository, they do not depend on an external image host.
